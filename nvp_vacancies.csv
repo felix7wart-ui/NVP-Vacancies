@@ -1,5 +1,6 @@
 firm,website,status,careers_page,external_job_platform,opening_words_found,no_opening_phrase,result
 365 Capital,https://365capital.com/,ok,,,,,NO CAREERS PAGE FOUND
+3d investors,https://www.3d-investors.be/nl,ok,https://www.3d-investors.be/nl/jobs,,"internship, stagiair",,LIKELY OPENINGS
 3i Benelux,http://www.3i.com,ok,http://www.3i.com/about-us/careers/,https://3i.wd103.myworkdayjobs.com/Intern_Career,internship,,JOBS ON EXTERNAL PLATFORM - CHECK LINK
 4impact capital,https://www.4impact.vc/,ok,,,,,NO CAREERS PAGE FOUND
 5square,http://www.5square.nl,ok,,,,,NO CAREERS PAGE FOUND
@@ -24,7 +25,7 @@ Berk Partners,http://www.berkpartners.nl,ok,,,,,NO CAREERS PAGE FOUND
 BioGeneration Ventures,http://www.biogenerationventures.com,ok,https://biogenerationventures.com/en/careers/,,vacancy,,LIKELY OPENINGS
 Bolster Investment Partners,http://www.bolsterinvestments.nl/,ok,https://bolsterinvestments.nl/werken-bij/,,"associate, intern, stagiair, vacature",,LIKELY OPENINGS
 Brabantse Ontwikkelings Maatschappij,http://www.bom.nl,ok,https://www.bom.nl/werken-bij,https://bom-holding-bv.homerun.co/open-sollicitatie/nl,"analyst, associate, vacature",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
-Bridgepoint Netherlands,http://www.bridgepoint.eu,ok,,,,,NO CAREERS PAGE FOUND
+Bridgepoint Netherlands,http://www.bridgepoint.eu,error: HTTPError,,,,,CHECK BY HAND
 Brightlands Venture Partners,https://brightlandsventurepartners.com/,ok,,,,,NO CAREERS PAGE FOUND
 Cape Investment Partners,https://www.capeinvestments.nl/,ok,,,,,NO CAREERS PAGE FOUND
 Capital A,https://www.capitalapartners.nl/,ok,,,,,NO CAREERS PAGE FOUND
@@ -45,11 +46,11 @@ Dei Capital Management,https://www.dei-capital.com/,ok,,,,,NO CAREERS PAGE FOUND
 DELTA Equity Partners,https://delta-equitypartners.com/,ok,,,,,NO CAREERS PAGE FOUND
 DFF Ventures,https://www.dff.ventures/,ok,,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
 Dolfin,http://www.dolfincapital.com/,ok,,,,,NO CAREERS PAGE FOUND
-Écart Invest,http://www.ecart.nl,ok,,,,,NO CAREERS PAGE FOUND
+Écart Invest,http://www.ecart.nl,ok,https://ecart.nl/vacatures/,,vacature,,LIKELY OPENINGS
 ECFG Venture Capital,https://ecfg.nl/en/venture-capital/,ok,https://ecfg.nl/en/over-ecfg/onze-vacatures/,,"job opening, vacancies",no open vacancies,UNCLEAR - CHECK BY HAND
 Egeria Capital Management,http://www.egeria.nl,ok,https://egeriagroup.com/career/,https://egeria.recruitee.com/,vacancies,,JOBS ON EXTERNAL PLATFORM - CHECK LINK
-EQT Life Sciences,https://eqtgroup.com/private-capital/eqt-life-sciences,ok,https://eqtgroup.com/about/careers,https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4282949101,"associate, job opening",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
-EQT Partners Netherlands,https://eqtgroup.com/private-capital/private-equity/,ok,https://eqtgroup.com/about/careers,https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4282949101,"associate, job opening",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
+EQT Life Sciences,https://eqtgroup.com/private-capital/eqt-life-sciences,ok,https://eqtgroup.com/about/careers,https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4282949101,"associate, intern, job opening",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
+EQT Partners Netherlands,https://eqtgroup.com/private-capital/private-equity/,ok,https://eqtgroup.com/about/careers,https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4282949101,"associate, intern, job opening",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
 Esses Capital Partners,https://www.essescapitalpartners.com/,ok,,,,,NO CAREERS PAGE FOUND
 Fairtree Elevant Management B.V.,https://www.fairtree.com/elevantventures/,ok,https://www.fairtree.com/careers/,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
 Forbion,http://www.forbion.com,ok,http://www.forbion.com/about-us/careers/,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
@@ -58,7 +59,7 @@ Future Tech Ventures,https://www.futuretechventures.nl,ok,,,,,NO CAREERS PAGE FO
 Gilde Equity Management,http://www.gembenelux.com,ok,,,,,NO CAREERS PAGE FOUND
 Gilde Healthcare Partners,http://www.gildehealthcare.com,ok,http://www.gildehealthcare.com/career-opportunities,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
 Gimv Nederland Holding,http://www.gimv.nl,ok,,,,,NO CAREERS PAGE FOUND
-Graduate Ventures Pre-Seed,https://www.graduate.nl/,ok,https://jobs.graduate.nl/jobs,,"analyst, associate, internship, job opening, werkstudent",,LIKELY OPENINGS
+Graduate Ventures Pre-Seed,https://www.graduate.nl/,ok,https://jobs.graduate.nl/jobs,,"analyst, associate, intern, internship, job opening",,LIKELY OPENINGS
 Health Investment Partners,http://healthinvestmentpartners.nl/,ok,,,,,NO CAREERS PAGE FOUND
 Holland Capital Management,https://hollandcapital.nl/,ok,https://hollandcapital.nl/vacatures-investeringsmaatschappij/,,"analyst, intern, internship, vacancies, vacature, we are looking",,LIKELY OPENINGS
 Horizon Flevoland,https://www.horizonflevoland.nl/ik-zoek-geld,ok,https://horizonflevoland.nl/werken-bij/,,vacature,,LIKELY OPENINGS
@@ -79,7 +80,7 @@ Innovation Industries,http://www.innovationindustries.com,ok,http://www.innovati
 InnovationQuarter,https://www.innovationquarter.nl/,ok,https://www.innovationquarter.nl/werken-bij/,,vacature,,LIKELY OPENINGS
 Intersaction,http://www.intersaction.com/,ok,https://intersaction.com/nl/team/vacatures,,"stagiair, vacature",,LIKELY OPENINGS
 Invest NL,https://www.invest-nl.nl/,ok,,,,,NO CAREERS PAGE FOUND
-Karmijn Kapitaal,http://www.karmijnkapitaal.nl,ok,https://jobs.karmijnkapitaal.nl/jobs,,"intern, stagiair, vacancies",,LIKELY OPENINGS
+Karmijn Kapitaal,http://www.karmijnkapitaal.nl,ok,https://jobs.karmijnkapitaal.nl/jobs,,"stagiair, vacancies",,LIKELY OPENINGS
 Knop Investments B.V.,https://www.knopinvestments.com,ok,,,,,NO CAREERS PAGE FOUND
 Kohlberg Kravis Roberts & Co Partners,https://www.kkr.com/,ok,https://www.kkr.com/,,analyst,,LIKELY OPENINGS
 Levine Leichtman Capital Partners,http://www.llcp.com,ok,,,,,NO CAREERS PAGE FOUND
@@ -87,7 +88,7 @@ Lexar Partners,https://lexarpartners.com/,ok,https://lexarpartners.com/werken-bi
 LIOF,http://www.liof.nl,ok,https://werkenbijliof.nl/,,vacature,,LIKELY OPENINGS
 LUMO Labs,https://lumolabs.io/,ok,https://lumolabs.io/jobs,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
 Main Capital Partners,http://www.main.nl,ok,https://main.nl/vacancies/,,vacancies,,LIKELY OPENINGS
-Marktlink Capital,https://www.marktlinkcapital.com/nl/,ok,https://careers.marktlinkcapital.com/,https://recruitee.com,"associate, intern, open position, werkstudent",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
+Marktlink Capital,https://www.marktlinkcapital.com/nl/,ok,https://careers.marktlinkcapital.com/,https://recruitee.com,"intern, open position, werkstudent",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
 Mentha Capital,https://mentha.eu/,ok,https://mentha.eu/vacancies/,,"intern, vacancies",,LIKELY OPENINGS
 MGF,https://www.mgf.nl/,ok,,,,,NO CAREERS PAGE FOUND
 Move Energy Fund Management B.V.,https://www.moveenergy.vc,ok,,,,,NO CAREERS PAGE FOUND
@@ -104,21 +105,21 @@ NPM Capital N.V.,http://www.npm-capital.com,ok,,,,,NO CAREERS PAGE FOUND
 O2 Capital Partners B.V.,https://o2capital.nl/,ok,,,,,NO CAREERS PAGE FOUND
 One Two Capital,https://www.onetwocapital.com/nl/,ok,https://www.onetwocapital.com/careers,,"analyst, stagiair, vacature, we zoeken",,LIKELY OPENINGS
 Oost NL,https://oostnl.nl/nl,ok,https://oostnl.nl/werken-bij-oost-nl,,vacature,,LIKELY OPENINGS
-Opera Tech Ventures SLP / BNP Paribas Netherlands,https://www.operatechventures.com/,ok,https://www.operatechventures.com/jobs/,https://jobs.ashbyhq.com/hokodo.co,,,JOBS ON EXTERNAL PLATFORM - CHECK LINK
+Opera Tech Ventures SLP / BNP Paribas Netherlands,https://www.operatechventures.com/,ok,,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
 Panta Holdings B.V.,https://www.pantaholdings.nl,ok,https://pantaholdings.nl/werken-bij/,,vacature,geen vacatures,UNCLEAR - CHECK BY HAND
 Parcom,http://www.parcom.com,ok,,,,,NO CAREERS PAGE FOUND
 Photon Capital Partners,https://www.photoncapital.com,ok,,,,,NO CAREERS PAGE FOUND
 Plain Vanilla Investments,http://www.plainvanilla.nl,ok,http://www.plainvanilla.nl/jobs,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
 Pontex Investment Partners,https://pontex-ip.nl/,ok,https://pontex-ip.nl/vacatures/,,"analyst, associate, stagiair, vacature",,LIKELY OPENINGS
-Pride Capital Partners,https://www.pridecapital.nl/,ok,https://www.pridecapital.nl/vacancies,,"associate, vacancies, we are looking",,LIKELY OPENINGS
+Pride Capital Partners,https://www.pridecapital.nl/,ok,https://www.pridecapital.nl/vacancies,,"analyst, associate, internship, vacancies, we are looking",,LIKELY OPENINGS
 Prime Ventures,http://www.primeventures.com,ok,,,,,NO CAREERS PAGE FOUND
-Quadrum Capital,http://www.quadrum-capital.nl/,ok,https://www.quadrum-capital.nl/en/about-quadrum/vacancies,,"associate, internship, vacancies",,LIKELY OPENINGS
+Quadrum Capital,http://www.quadrum-capital.nl/,ok,https://www.quadrum-capital.nl/nl/over-quadrum/vacatures,,"associate, stagiair, vacature",,LIKELY OPENINGS
 Rabo Investments,https://raboinvestments.com/nl/,ok,,,,,NO CAREERS PAGE FOUND
 Rivean Capital,https://riveancapital.com/,ok,,,,,NO CAREERS PAGE FOUND
 Riverside Europe,https://www.riversideeurope.com/,error: ConnectionError,,,,,CHECK BY HAND
-Rockstart,https://rockstart.com/,ok,https://rockstart.com/careers/,,"associate, open position",,LIKELY OPENINGS
+Rockstart,https://rockstart.com/,ok,https://rockstart.com/careers/,,open position,,LIKELY OPENINGS
 ROM InWest,https://rominwest.nl/,ok,,https://rominwest.homerun.co/,,,JOBS ON EXTERNAL PLATFORM - CHECK LINK
-ROM Utrecht Region,https://www.romutrechtregion.nl/investeren/,ok,https://romutrechtregion.nl/werken-bij/,https://rom-utrecht-region.homerun.co/opzet-stagaire-rom-nederlands,"intern, internship, open position, vacature",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
+ROM Utrecht Region,https://www.romutrechtregion.nl/investeren/,ok,https://romutrechtregion.nl/werken-bij/,https://rom-utrecht-region.homerun.co/communicatie-adviseur-2,"stagiair, vacature",,JOBS ON EXTERNAL PLATFORM - CHECK LINK
 Rubio,https://www.rubio.vc/,ok,https://rubio.getro.com/companies,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
 SEAM Investments,https://seaminvestments.nl/,ok,,,,,NO CAREERS PAGE FOUND
 SET Ventures,http://www.setventures.com,ok,https://careers.setventures.com/jobs,,internship,,LIKELY OPENINGS
@@ -126,7 +127,7 @@ SHIFT Invest,http://www.shiftinvest.com,ok,http://www.shiftinvest.com/careers,ht
 Smile Invest,http://www.smile-invest.com,ok,,,,,NO CAREERS PAGE FOUND
 Smile Sail & AI N.V.,https://www.smile-sail.com/,ok,,,,,NO CAREERS PAGE FOUND
 Sofindev Management N.V.,https://www.sofindev.com,ok,https://www.sofindev.com/nl/jobs,,"analyst, internship, stageplaats, vacature",,LIKELY OPENINGS
-StartGreen Capital,http://www.startgreen.nl,ok,https://startgreen.nl/werken-bij/,,"stagiair, vacature, we zoeken, wij zoeken",,LIKELY OPENINGS
+StartGreen Capital,http://www.startgreen.nl,ok,https://startgreen.nl/werken-bij/,,"analyst, stagiair, vacature, we zoeken, wij zoeken",,LIKELY OPENINGS
 Strong Root Capital,https://www.strongrootcapital.nl/,ok,,,,,NO CAREERS PAGE FOUND
 Synergia Capital Partners,http://www.synergia.nl,ok,,,,,NO CAREERS PAGE FOUND
 Thuja Capital Management,http://www.thujacapital.com,ok,,,,,NO CAREERS PAGE FOUND
@@ -146,6 +147,6 @@ Victus Participations,https://victusparticipations.com/,ok,,,,,NO CAREERS PAGE F
 Volve Capital,https://www.volve.capital/,ok,,,,,NO CAREERS PAGE FOUND
 Vortex Capital Partners,http://www.vortexcp.com,ok,https://vortexcp.com/careers/,,"internship, open position",,LIKELY OPENINGS
 VP Capital,https://vpcapital.eu/en/,ok,,,,,NO CAREERS PAGE FOUND
-Wadinko,http://www.wadinko.nl,ok,,,,,NO CAREERS PAGE FOUND
+Wadinko,http://www.wadinko.nl,ok,http://www.wadinko.nl/nieuws/vacature-office-assistant-organisatorisch-sterk-en-communicatief-vaardig,,"vacature, we zoeken",,LIKELY OPENINGS
 Warburg Pincus B.V.,https://www.warburgpincus.com/,error: HTTPError,,,,,CHECK BY HAND
 Waterland Private Equity Investments,http://www.waterland.nu,ok,,,,,"CAREERS PAGE, NO OPENINGS DETECTED"
